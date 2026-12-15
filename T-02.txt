@@ -1,0 +1,6 @@
+T-02
+As a Loan Officer,
+I want to, view all submitted loan applications,
+So that, I can monitor and manage customer loan request.
+
+Acceptance Criteria: Proper applicant information and status is displayed.
